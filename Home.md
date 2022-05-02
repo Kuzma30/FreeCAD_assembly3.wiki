@@ -1,3 +1,5 @@
 Welcome to the FreeCAD_assembly3 wiki!
+
 Select you language
-Українська [[uk/Home]]
+
+Українська [[uk_Home]]
