@@ -1,38 +1,38 @@
 Witaj w Wiki FreeCAD dla środowiska pracy Złożenie 3!
 
-* [[Instrukcje kompilacji]]
-* [[Zagadnienia]]
-* [[Navigation]]
+* [pl_Instrukcje kompilacji](pl_Build Instruction)
+* [[pl_Zagadnienia]]
+* [[pl_Navigation]]
 * Poradniki
-    * [[Common Operations]]
-    * [[Zastępowanie części]]
-    * [[Tworzenie szkicu-szkieletu]]
-    * [[Jak obsługiwać złożenie o dużych rozmiarach]]
-    * [[Modelowanie z wykorzystaniem złożenia]]
-    * [[Constraint with Expressions]]
-* [[Constraints and Solvers]]
-    * [[Lock]]
-    * [[Plane Alignment]]
-    * [[Plane Coincident]]
-    * [[Axial Alignment]]
-    * [[Same Orientation]]
-    * [[Multi Parallel]]
-    * [[Angle and Perpendicular]]
-    * [[Points Coincident]]
-    * [[Points in Plane]]
-    * [[Points on Circle]]
-    * [[Points Distance]]
-    * [[Points Plane Distance]]
-    * [[Point Line Distance]]
-    * [[Symmetric]]
+    * [[pl_Common Operations]]
+    * [[pl_Zastępowanie części]]
+    * [[pl_Tworzenie szkicu-szkieletu]]
+    * [[pl_Jak obsługiwać złożenie o dużych rozmiarach]]
+    * [[pl_Modelowanie z wykorzystaniem złożenia]]
+    * [[pl_Constraint with Expressions]]
+* [[pl_Constraints and Solvers]]
+    * [[pl_Lock]]
+    * [[pl_Plane Alignment]]
+    * [[pl_Plane Coincident]]
+    * [[pl_Axial Alignment]]
+    * [[pl_Same Orientation]]
+    * [[pl_Multi Parallel]]
+    * [[pl_Angle and Perpendicular]]
+    * [[pl_Points Coincident]]
+    * [[pl_Points in Plane]]
+    * [[pl_Points on Circle]]
+    * [[pl_Points Distance]]
+    * [[pl_Points Plane Distance]]
+    * [[pl_Point Line Distance]]
+    * [[pl_Symmetric]]
 * Informacje o wydaniu
-    * [0.11](wiki/Release-Notes-0.11)
-    * [0.10](wiki/Release-Notes-0.10)
-    * [0.9](wiki/Release-Notes-0.9)
-    * [0.8](wiki/Release-Notes-0.8)
-    * [0.6](wiki/Release-Notes-0.6)
-    * [0.5](wiki/Release-Notes-0.5)
-    * [0.4](wiki/Release-Notes-0.4)
-    * [0.3](wiki/Release-Notes-0.3)
-    * [0.2](wiki/Release-Notes-0.2)
+    * [0.11](pl_Release-Notes-0.11)
+    * [0.10](pl_Release-Notes-0.10)
+    * [0.9](pl_Release-Notes-0.9)
+    * [0.8](pl_Release-Notes-0.8)
+    * [0.6](pl_Release-Notes-0.6)
+    * [0.5](pl_Release-Notes-0.5)
+    * [0.4](pl_Release-Notes-0.4)
+    * [0.3](pl_Release-Notes-0.3)
+    * [0.2](pl_Release-Notes-0.2)
     * 0.1 — Wstępna wersja zapoznawcza
