@@ -34,5 +34,5 @@ Welcome to the FreeCAD Assembly3 wiki!
     * [0.5](uk_Release-Notes-0.5)
     * [0.4](uk_Release-Notes-0.4)
     * [0.3](uk_Release-Notes-0.3)
-    * [0.2](uk_Release-Notes-0.2)
+    * [[0.2|uk_Release-Notes-0.2]]
     * 0.1 - Initial preview release
