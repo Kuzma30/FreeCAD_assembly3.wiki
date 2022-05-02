@@ -26,13 +26,13 @@ Welcome to the FreeCAD Assembly3 wiki!
     * [[uk_Point Line Distance]]
     * [[uk_Symmetric]]
 * Release Notes
-    * [0.11](uk_Release-Notes-0.11)
-    * [0.10](uk_Release-Notes-0.10)
-    * [0.9](uk_Release-Notes-0.9)
-    * [0.8](uk_Release-Notes-0.8)
-    * [0.6](uk_Release-Notes-0.6)
-    * [0.5](uk_Release-Notes-0.5)
-    * [0.4](uk_Release-Notes-0.4)
-    * [0.3](uk_Release-Notes-0.3)
+    * [0.11|uk_Release-Notes-0.11]]
+    * [0.10|uk_Release-Notes-0.10]]
+    * [0.9|uk_Release-Notes-0.9]]
+    * [0.8|uk_Release-Notes-0.8]]
+    * [0.6|uk_Release-Notes-0.6]]
+    * [0.5|uk_Release-Notes-0.5]]
+    * [0.4|uk_Release-Notes-0.4]]
+    * [[0.3|uk_Release-Notes-0.3]]
     * [[0.2|uk_Release-Notes-0.2]]
     * 0.1 - Initial preview release
