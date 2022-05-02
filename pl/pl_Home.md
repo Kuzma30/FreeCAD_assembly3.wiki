@@ -1,6 +1,6 @@
 Witaj w Wiki FreeCAD dla środowiska pracy Złożenie 3!
 
-* [[pl_Instrukcje kompilacji]](pl_Build Instruction)
+* [Instrukcje kompilacji](pl_Build Instruction)
 * [[pl_Zagadnienia]]
 * [[pl_Navigation]]
 * Poradniki
