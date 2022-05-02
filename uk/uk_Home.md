@@ -10,7 +10,7 @@ Welcome to the FreeCAD Assembly3 wiki!
     * [[uk_How to Handle Large Scale Assembly]]
     * [[uk_Modeling using Assembly]]
     * [[uk_Constraint with Expressions]]
-* [[Constraints and Solvers]]
+* [[uk_Constraints and Solvers]]
     * [[uk_Lock]]
     * [[uk_Plane Alignment]]
     * [[uk_Plane Coincident]]
@@ -26,13 +26,13 @@ Welcome to the FreeCAD Assembly3 wiki!
     * [[uk_Point Line Distance]]
     * [[uk_Symmetric]]
 * Release Notes
-    * [0.11](wiki/Release-Notes-0.11)
-    * [0.10](wiki/Release-Notes-0.10)
-    * [0.9](wiki/Release-Notes-0.9)
-    * [0.8](wiki/Release-Notes-0.8)
-    * [0.6](wiki/Release-Notes-0.6)
-    * [0.5](wiki/Release-Notes-0.5)
-    * [0.4](wiki/Release-Notes-0.4)
-    * [0.3](wiki/Release-Notes-0.3)
-    * [0.2](wiki/Release-Notes-0.2)
+    * [0.11](uk_Release-Notes-0.11)
+    * [0.10](uk_Release-Notes-0.10)
+    * [0.9](uk_Release-Notes-0.9)
+    * [0.8](uk_Release-Notes-0.8)
+    * [0.6](uk_Release-Notes-0.6)
+    * [0.5](uk_Release-Notes-0.5)
+    * [0.4](uk_Release-Notes-0.4)
+    * [0.3](uk_Release-Notes-0.3)
+    * [0.2](uk_Release-Notes-0.2)
     * 0.1 - Initial preview release
