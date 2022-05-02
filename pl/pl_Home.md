@@ -14,7 +14,7 @@ Witaj w Wiki FreeCAD dla środowiska pracy Złożenie 3!
     * [[Wiązanie blokady odległości|pl_Lock]]
     * [[Wyrównanie płaszczyzny|pl_Plane Alignment]]
     * [[Zbieżność płaszczyzn|pl_Plane Coincident]]
-    * [[Wyrównanie osi|pl_Axial Alignment]
+    * [[Wyrównanie osi|pl_Axial Alignment]]
     * [[Identyczna orientacja|pl_Same Orientation]]
     * [[Równoległość wielokrotna|pl_Multi Parallel]]
     * [[Kąt i prostopadłość|pl_Angle and Perpendicular]]
@@ -26,13 +26,13 @@ Witaj w Wiki FreeCAD dla środowiska pracy Złożenie 3!
     * [[Odległość linia — punkt|pl_Point Line Distance]]
     * [[Symetria|pl_Symmetric]]
 * Informacje o wydaniu
-    * [0.11](wiki/Release-Notes-0.11)
-    * [0.10](wiki/Release-Notes-0.10)
-    * [0.9](wiki/Release-Notes-0.9)
-    * [0.8](wiki/Release-Notes-0.8)
-    * [0.6](wiki/Release-Notes-0.6)
-    * [0.5](wiki/Release-Notes-0.5)
-    * [0.4](wiki/Release-Notes-0.4)
-    * [0.3](wiki/Release-Notes-0.3)
-    * [0.2](wiki/Release-Notes-0.2)
+    * [[0.11|pl_Release-Notes-0.11]]
+    * [[0.10|pl_Release-Notes-0.10]]
+    * [[0.9|pl_Release-Notes-0.9]]
+    * [[0.8|pl_Release-Notes-0.8]]
+    * [[0.6|pl_Release-Notes-0.6]]
+    * [[0.5|pl_Release-Notes-0.5]]
+    * [[0.4|pl_Release-Notes-0.4]]
+    * [[0.3|pl_Release-Notes-0.3]]
+    * [[0.2|pl_Release-Notes-0.2]]
     * 0.1 — Wstępna wersja zapoznawcza
